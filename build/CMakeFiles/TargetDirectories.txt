@@ -1,0 +1,3 @@
+/home/fhs/桌面/SDL_test/build/CMakeFiles/MySDLGame.dir
+/home/fhs/桌面/SDL_test/build/CMakeFiles/edit_cache.dir
+/home/fhs/桌面/SDL_test/build/CMakeFiles/rebuild_cache.dir

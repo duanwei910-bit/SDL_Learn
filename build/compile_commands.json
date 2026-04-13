@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/fhs/桌面/SDL_test/build",
+  "command": "/usr/bin/g++  -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/MySDLGame.dir/main.cpp.o -c /home/fhs/桌面/SDL_test/main.cpp",
+  "file": "/home/fhs/桌面/SDL_test/main.cpp",
+  "output": "CMakeFiles/MySDLGame.dir/main.cpp.o"
+}
+]
